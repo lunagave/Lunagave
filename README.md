@@ -1,3 +1,5 @@
+![Luna mosaico de bienvenida](luna-mosaico-bienvenida.webp)
+
 <div align="center">
 
 # 🌙 LUNA
