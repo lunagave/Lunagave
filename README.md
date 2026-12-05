@@ -73,9 +73,6 @@ Pones un **video o una foto como fondo** de tu escritorio, sin terminal y sin co
 
 ---
 
-
----
-
 ## 📦 AppImage
 
 [![Descargar AppImage](https://lunagave.info/wp-content/uploads/2026/12/appimage-boton.png)](https://lunagave.info/wp-content/uploads/2026/12/Luna-1.0-x86_64.appimage)
