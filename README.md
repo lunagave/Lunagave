@@ -79,4 +79,38 @@ Pones un **video o una foto como fondo** de tu escritorio, sin terminal y sin co
 
 **AppImage:** un solo archivo, sin instalar y sin comandos. Bájalo, dale permiso de ejecución y doble clic. Funciona en cualquier distro Linux.
 
+## 📦 Repositorio propio
+
+El repositorio propio ya está en vivo: https://lunagave.info/repo/
+
+**Paso 1: registra el repositorio**
+
+Arch — agrega a `/etc/pacman.conf`:
+
+```
+[luna]
+SigLevel = Optional TrustAll
+Server = https://lunagave.info/repo/arch/$arch
+```
+
+Debian:
+
+```bash
+echo "deb [trusted=yes] https://lunagave.info/repo/debian stable main" | sudo tee /etc/apt/sources.list.d/luna.list && sudo apt update
+```
+
+**Paso 2: instala**
+
+Arch:
+
+```bash
+sudo pacman -Sy luna-wallpaper grub-luna
+```
+
+Debian:
+
+```bash
+sudo apt install luna grub-luna
+```
+
 ## 🖼️ Formatos
