@@ -62,4 +62,8 @@ Pones un **video o una foto como fondo** de tu escritorio, sin terminal y sin co
 
 **AppImage:** un solo archivo, sin instalar y sin comandos. Bájalo, dale permiso de ejecución y doble clic. Funciona en cualquier distro Linux.
 
+## 📦 Repositorio propio
+
+Próximamente
+
 ## 🖼️ Formatos
